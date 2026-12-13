@@ -1,0 +1,16 @@
+﻿{
+    "schemaVersion":  1,
+    "versionCode":  9,
+    "versionName":  "1.2.0-beta.2",
+    "releaseTitle":  "Aether v1.2.0 Beta 2",
+    "releaseNotes":  "- Fixed Liquid Glass startup crash (Size.isUnspecified guard in DrawBackdropNode \u0026 ClearLiquidGlass)\n- Automatic in-app Update Pop-Up for both Stable and enrolled Beta releases\n- Enrolled Beta users check both update-beta.json and update.json and pick the newest release\n- Toggling Receive Beta Pre-Releases immediately checks for available Beta updates\n- Real behind-surface GPU Liquid Glass / Frosted / Solid materials + 4 UI Identities + Dual-Deck Automix + NewPipe stream rescue",
+    "apkUrl":  "https://github.com/Rvgaming7/Aether-Releases/releases/download/v1.2.0-beta.2/Aether-v1.2.0-beta.2-release.apk",
+    "apkSizeBytes":  6317182,
+    "sha256":  "d545c88e44f51250b25ecb899383b8c30f55daa1d431a7093eb2de06e3d07cd3",
+    "minSupportedVersionCode":  1,
+    "publishedAt":  "2026-12-13T13:24:39Z",
+    "isMandatory":  false,
+    "channel":  "beta",
+    "expectedPackageId":  "com.aether.music",
+    "signingCertSha256":  "292994550536ed2bfe1f0867ecfac381bc826f63a948c12a4d7d46872dd2eb2d"
+}
